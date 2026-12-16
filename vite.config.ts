@@ -4,7 +4,7 @@ import tailwindcss from '@tailwindcss/vite'
 import fs from 'node:fs'
 import path from 'node:path'
 
-import siteConfiguration from './.figma/make/site.json'
+// import siteConfiguration from './.figma/make/site.json'
 
 
 // Vite config — https://vitejs.dev/config/
@@ -21,15 +21,15 @@ export default defineConfig(({ mode }) => {
     plugins: [
 react(),
       tailwindcss(),
-      figmaSiteConfiguration(siteConfiguration),
-      figmaPublicDirSync(),
-      figmaErrorOverlayReplay(),
-      figmaMissedUpdateReload(),
-      figmaModuleLoadRetry(),
-      figmaDependencyInstallReload(),
-      figmaReactRefreshBoundaryFallback(),
-      figmaMakeKitPlugin({ storiesGlob: '/src/**/*.stories.{ts,tsx,js,jsx}' }),
-      figmaLinkedPackageSourcemaps(),
+      //figmaSiteConfiguration(siteConfiguration),
+      //figmaPublicDirSync(),
+      //figmaErrorOverlayReplay(),
+      //figmaMissedUpdateReload(),
+     // figmaModuleLoadRetry(),
+      //figmaDependencyInstallReload(),
+      //figmaReactRefreshBoundaryFallback(),
+      //figmaMakeKitPlugin({ storiesGlob: '/src/**/*.stories.{ts,tsx,js,jsx}' }),
+     // figmaLinkedPackageSourcemaps(),
     ],
     resolve: {
       alias: {
