@@ -1,0 +1,38 @@
+@font-face { font-family: "Crimson Text:Regular"; font-style: normal; src: url("/assets/fonts/CrimsonText-Regular_2"); font-display: block; }
+@font-face { font-family: "DM Sans:Regular"; font-style: normal; src: url("/assets/fonts/DMSans_opsz_wght__1"); font-display: block; }
+@font-face { font-family: "Inter:Regular"; font-style: normal; src: url("/assets/fonts/Inter_1"); font-display: block; }
+@font-face { font-family: "Merriweather:Regular"; font-style: normal; src: url("/assets/fonts/Merriweather_opsz_wdth_wght__1"); font-display: block; }
+@font-face { font-family: "Montserrat:Bold"; font-style: normal; font-weight: 700; src: url("/assets/fonts/Montserrat_wght__2"); font-display: block; }
+@font-face { font-family: "Montserrat:Regular"; font-style: normal; src: url("/assets/fonts/Montserrat_wght__2"); font-display: block; }
+@font-face { font-family: "Roboto Mono:Regular"; font-style: normal; src: url("/assets/fonts/RobotoMono_wght__2"); font-display: block; }
+
+.site-nav .site-anchor { min-height: 44px; }
+.site-nav { padding-block: 8px; }
+
+[data-name="Nav tabs"] button { transition: background-color .3s cubic-bezier(.215,.61,.355,1); }
+[data-name="Nav tabs"] button:hover,
+[data-name="Nav tabs"] button:focus-visible { background-color: #4a66ac33; }
+[data-name="Nav tabs"] + [data-name="Hero container"] { animation: site-variant-in .8s cubic-bezier(.215,.61,.355,1); }
+
+[data-reveal="color"]:is(:hover,:focus-visible) > [data-name="COLOR"] { opacity: 1; }
+[data-reveal="color"]:is(:hover,:focus-visible) > [data-name="BW"] { opacity: 0; }
+[data-reveal="analog"] > [data-name="Image"] > [data-name="Text"] > * {
+  transition: opacity .5s cubic-bezier(.215,.61,.355,1);
+}
+[data-reveal="analog"]:is(:hover,:focus-visible) > [data-name="Image"] > [data-name="Text"] > * { opacity: 1; }
+[data-reveal="analog"]:is(:hover,:focus-visible) > [data-name="Image"] > [data-node-id$=";4210:131"] { backdrop-filter: blur(3.9px); }
+
+.site-lightbox::backdrop {
+  background: #ffffff1a;
+  backdrop-filter: blur(16px);
+}
+
+@keyframes site-variant-in {
+  from { opacity: .45; }
+  to { opacity: 1; }
+}
+
+@media (max-width: 540px) {
+  .site-nav { left: 50%; max-width: calc(100% - 12px); gap: 10px; padding-inline: 10px; }
+  .site-nav .site-anchor { white-space: normal; text-wrap: balance; }
+}
