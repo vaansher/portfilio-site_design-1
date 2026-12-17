@@ -1141,7 +1141,9 @@ function Header() {
         <br aria-hidden />
         на вторую жизнь вещей
       </h1>
-      <div className="bg-[#7198f8] h-[362px] relative rounded-[30px] shrink-0 w-full" data-name="Hero image" data-node-id="4198:229">
+       <div className="relative -mt-[16px] w-full shrink-0">
+      <div className="sticky z-10 h-[448px] w-full bg-white" style={{ top: `calc(100dvh * ${0.5 / scale} - 224px)` }} data-name="Hero image" data-node-id="4198:229">
+          <div className="absolute inset-x-0 bottom-0 h-[362px] rounded-[30px] bg-[#7198f8]">
         <Component3 />
       </div>
     </header>
