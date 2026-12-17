@@ -39,9 +39,6 @@ jobs:
 
       - name: Setup Pages
         uses: actions/configure-pages@v4
-
-      - name: List dist assets
-        run: ls -la dist/assets
         
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
