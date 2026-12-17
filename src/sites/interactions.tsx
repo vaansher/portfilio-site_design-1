@@ -95,19 +95,8 @@ export function SiteMotion() {
         observer.observe(element);
       }
     }
-    const cover = document.querySelector<HTMLElement>('[data-node-id="I4198:229;2248:291"]');
-    let frame = 0;
-    function parallax() {
-      cancelAnimationFrame(frame);
-      frame = requestAnimationFrame(() => {
-        if (cover) cover.style.translate = `0 ${reduced.matches ? 0 : Math.min(window.scrollY, 812) * .05}px`;
-      });
-    }
-    window.addEventListener("scroll", parallax, { passive: true });
     return () => {
       observer.disconnect();
-      cancelAnimationFrame(frame);
-      window.removeEventListener("scroll", parallax);
       document.removeEventListener("error", fallback, true);
     };
   }, []);
