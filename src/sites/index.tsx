@@ -1133,18 +1133,21 @@ function Component3() {
   );
 }
 
-function Header() {
+function Header({ scale }: { scale: number }) {
   return (
-    <header className="content-stretch flex flex-col gap-[70px] h-[681px] items-start overflow-clip relative shrink-0 w-full" data-name="Header" data-node-id="4198:227">
+    <header className="relative flex w-full shrink-0 flex-col items-start" data-name="Header" data-node-id="4198:227">
       <h1 className="[word-break:break-word] block font-['Merriweather:Regular',sans-serif] font-normal h-[249px] leading-[0.85] min-w-full relative shrink-0 text-[#4a66ac] text-[96px] text-center tracking-[-4.8px] w-[min-content] whitespace-pre-wrap" style={{ fontVariationSettings: '"wdth" 100' }} data-node-id="4198:228">
         {`Три взгляда `}
         <br aria-hidden />
         на вторую жизнь вещей
       </h1>
-       <div className="relative -mt-[16px] w-full shrink-0">
-      <div className="sticky z-10 h-[448px] w-full bg-white" style={{ top: `calc(100dvh * ${0.5 / scale} - 224px)` }} data-name="Hero image" data-node-id="4198:229">
+      <div className="relative -mt-[16px] w-full shrink-0">
+        <div className="sticky z-10 h-[448px] w-full bg-white" style={{ top: `calc(100dvh * ${0.5 / scale} - 224px)` }} data-name="Hero image" data-node-id="4198:229">
           <div className="absolute inset-x-0 bottom-0 h-[362px] rounded-[30px] bg-[#7198f8]">
-        <Component3 />
+            <Component3 />
+          </div>
+        </div>
+        <div aria-hidden="true" style={{ height: `calc(100dvh * ${0.5 / scale} + 120px)` }} />
       </div>
     </header>
   );
@@ -2856,7 +2859,7 @@ export default function Desktop() {
       <main id="main-content" tabIndex={-1} className="mx-auto w-full max-w-[1280px]">
     <div className="bg-white content-stretch flex w-[1280px] flex-col items-start relative" data-breakpoint="true" data-breakpoint-id="node-4198_225" data-height="16954" style={{ zoom: scale }} data-name="Desktop" data-node-id="4198:225" data-width="1280">
       <Navigation />
-      <Header />
+      <Header scale={scale} />
       <Component4 />
       <Component5 />
       <Component6 />
