@@ -22,7 +22,7 @@ export default defineConfig(({ mode }) => {
 react(),
       tailwindcss(),
       //figmaSiteConfiguration(siteConfiguration),
-      //figmaPublicDirSync(),
+      figmaPublicDirSync(),
       //figmaErrorOverlayReplay(),
       //figmaMissedUpdateReload(),
      // figmaModuleLoadRetry(),
